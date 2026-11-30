@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 cmake_minimum_required(VERSION 3.16)
 project(nexora-memory VERSION 0.1.0 LANGUAGES C)
 
@@ -18,7 +19,7 @@ add_library(nexora_memory
 )
 add_library(nexora::memory ALIAS nexora_memory)
 add_library(structural_memory ALIAS nexora_memory)
-set_target_properties(nexora_memory PROPERTIES EXPORT_NAME memory)
+set_target_properties(nexora_memory PROPERTIES EXPORT_NAME memory INTERFACE_NEXORA_LICENSE "Apache-2.0")
 target_include_directories(nexora_memory
   PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>

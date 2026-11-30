@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Performance — nexora-memory
 
 Use named retained research/hardware records only; unreported code size, stack and latency NOT MEASURED.

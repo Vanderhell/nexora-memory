@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Limitations — nexora-memory
 
 Corrected historical comparisons found equivalence with tested Markov-2 reference, not general predictive superiority.
