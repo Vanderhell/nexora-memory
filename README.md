@@ -36,16 +36,16 @@ As a subdirectory, link target `nexora::memory`. See [integration](docs/INTEGRAT
 
 ## Memory and performance
 
-Use named retained research/hardware records only; unreported code size, stack and latency NOT MEASURED. Historical retained measurements, not measurements from this packaging session. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
+Use named retained research/hardware records only; unreported code size, stack and latency NOT MEASURED. Figures are retained historical measurements; no new performance measurements are claimed here. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
 
 ## Validation and limitations
 
-Historical assessment reports host and hardware PASS; scientific verdict inconclusive. Historical reports, not tests executed during packaging. Fresh results are recorded separately in [validation](docs/VALIDATION.md). Corrected historical comparisons found equivalence with tested Markov-2 reference, not general predictive superiority.
+Retained host and hardware records report PASS; scientific comparisons were inconclusive. These retained results are historical; current host regression results are reported separately in [validation](docs/VALIDATION.md). Corrected historical comparisons found equivalence with tested Markov-2 reference, not general predictive superiority.
 
-Research is closed; no new scientific conclusions are claimed. See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
+See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
 
 ## License and version
 
 **SPDX-License-Identifier:** Apache-2.0
 
-Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is initial packaging, not a mature or certified release.
+Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is the initial version and is not mature or certified.
